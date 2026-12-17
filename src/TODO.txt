@@ -1,0 +1,12 @@
+Improve the math corpus
+Improve the physics corpus
+Improve the coding corpus
+Improve the base corpus
+
+Have conversation memory
+
+Look into adding GPU accleration
+
+Look for a better voice model
+
+Wire up dtw and voice_feature files to voice.c
