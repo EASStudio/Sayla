@@ -1,0 +1,113 @@
+# Retrieval development set for SaylaEval --retrieval.
+# Paraphrases of stored questions, used while tuning knowledge base search
+# (stemming, synonyms, score weights, thresholds). Kept separate from
+# eval_questions.txt, which is the held-out test.
+# Format: <query> | <exact stored question it should find>
+#         <query> | -      (nothing should match: off-topic)
+
+whats the formula for a circle's area | What is the area of a circle?
+how would I solve 2x + 3 = 11 | How do you solve a linear equation like 2x + 3 = 11?
+explain sigma notation | What is sigma notation?
+area of a square? | What is the area of a square?
+is 0.999... the same as 1 | Does 0.999 repeating equal 1?
+quadratic equations - what are they | What is a quadratic equation?
+finding the slope of a line | How do you find the slope of a line?
+what do we call the number in front of a variable, a coefficient? | What is a coefficient?
+tell me about complex numbers | What is a complex number?
+dividing fractions | How do you divide fractions?
+how do I divide two fractions | How do you divide fractions?
+what's a polynomial | What is a polynomial?
+where is the y intercept | What is the y-intercept?
+expanding (a+b)^2 | How do you expand (a + b)^2?
+what makes an angle obtuse | What is an obtuse angle?
+least common multiple meaning | What is the least common multiple?
+how is simple interest calculated | What is simple interest?
+examples of irrational numbers | What is an irrational number?
+derivative of x^2 | What is the derivative of x squared?
+what does subset mean in set theory | What is a subset?
+explain simple harmonic motion | What is simple harmonic motion?
+kinetic friction definition | What is kinetic friction?
+why do astronauts float in orbit | Why are astronauts weightless in orbit?
+what is the energy of motion called | What is kinetic energy?
+which color of light has the longest wavelength | What color of light has the longest wavelength?
+how do standing waves form | What is a standing wave?
+why do the planets go around the sun | Why do planets orbit the Sun?
+centripetal acceleration formula | What is centripetal acceleration?
+what does voltage mean | What is voltage?
+stored energy due to position | What is potential energy?
+how much energy is needed to heat up water | How much energy does it take to heat water?
+focal length of a lens | What is focal length?
+how does a lever work | What is a lever?
+newtons third law | What is Newton's third law?
+how fast is light | What is the speed of light?
+whats a watt | What is a watt?
+what is a loss function in machine learning | What is a loss function?
+do while loops | What is a do while loop?
+what does a destructor do in c++ | What is a destructor in C++?
+what is the __init__ method for | What is __init__ in Python?
+define algorithm | What is an algorithm?
+explain RAII | What is RAII?
+the main function in a C program | What is the main function in C?
+check whether a dict has a key | How do I check if a key is in a dictionary?
+operator overloading in c++ | What is operator overloading?
+how do I use std::vector | What is std::vector?
+python sets | What is a set in Python?
+c++ templates | What is a template in C++?
+how do if statements work | What is an if statement?
+printing text in C | How do I print text in C?
+how do I install packages with pip | How do I install a package in Python?
+copying strings in C | How do I copy a string in C?
+what are macros in c | What is a macro in C?
+what causes a segfault | What is a segmentation fault, or segfault?
+what is a namespace in c++ | What is a namespace?
+hello world program in python | How do I write Hello World in Python?
+what does the free function do | What does free do in C?
+how do I release memory I got from malloc | What does free do in C?
+what is the capital of Japan | -
+who wrote Hamlet | -
+best pizza topping | -
+how many legs does a spider have | -
+what is the stock price of apple | -
+how do I bake bread | -
+
+# Off-topic questions (Sayla should say it doesn't know).
+what is the capital of australia | -
+who painted the mona lisa | -
+how do I change a car tire | -
+what time is it in tokyo | -
+recommend a good movie | -
+how tall is the eiffel tower | -
+what's the weather like tomorrow | What's the weather?
+who is the president of france | -
+how do I cook rice | -
+what is the population of india | -
+translate hello into spanish | -
+what is a good name for a dog | -
+how many calories are in an apple | -
+who invented the telephone | -
+what language do they speak in brazil | -
+how do I tie a tie | -
+what is the best smartphone | -
+when did world war 2 end | -
+how do I get rid of a cold | -
+what is the meaning of life | -
+write me a poem about the sea | -
+how far is the moon from earth | -
+what is the tallest mountain in africa | -
+who won the super bowl | -
+how do I plant tomatoes | -
+what is bitcoin worth | -
+what does a lawyer do | -
+how do I lose weight | -
+what is the longest river in the world | -
+how do I learn to play guitar | -
+what is a good book to read | -
+how many players are on a soccer team | -
+who is the richest person | -
+what is the chemical symbol for gold | -
+how do vaccines work | -
+what is the history of rome | -
+how do I write a resume | -
+what should I eat for dinner | -
+how do airplanes fly | -
+what is a black hole | What is a black hole?

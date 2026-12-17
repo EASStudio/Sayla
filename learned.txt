@@ -1,0 +1,58 @@
+# Sayla's learned data. Written by the app when you teach it:
+#   "Actually, <answer>" after a reply adds a Domain/User/Assistant block.
+#   Clicking Good on a generated reply adds one too.
+#   Clicking Wrong adds a Blocked block (that answer won't be given for that question).
+# You can edit or delete blocks by hand; blocks are separated by a blank line.
+# Newer blocks for the same question win.
+
+Domain: math
+User: What is the derivative of X?
+Assistant: A derivative measures how fast a function is changing at a point. It is the slope of the tangent line to the graph at that point.
+
+Domain: coding
+User: How to write a loop in C?
+Assistant: A C for loop has three parts: for (int i = 0; i < 10; i++) { ... } sets i to 0, runs while i is less than 10, and adds 1 to i after each pass.
+
+Domain: physics
+User: Who is Issac Newton?
+Assistant: Issac Newton was a famous physicist that came up with the three laws of motion.
+
+Domain: coding
+User: How to write a python functions?
+Assistant: Use def, a name, parameters, and a colon, then an indented body: def add(a, b): return a + b
+
+Domain: coding
+User: Tell me about C++
+Assistant: C++ is a programming language built on C that adds classes, templates, references, exceptions, and a large standard library, while still allowing low-level control.
+
+Domain: coding
+User: Hello world in c
+Assistant: #include <stdio.h>
+int main(void) { printf("Hello, world!\n"); return 0; }
+
+Domain: coding
+User: how to read input in c?
+Assistant: Use scanf from stdio.h, like scanf("%d", &n); to read an integer. For lines of text, fgets(buffer, sizeof(buffer), stdin) is safer.
+
+Blocked: how to write a if statment in C>
+Assistant: I'm not sure I know that exactly. The closest thing I know is "How to write a loop in C?":
+A C for loop has three parts: for (int i = 0; i < 10; i++) { ... } sets i to 0, runs while i is less than 10, and adds 1 to i after each pass.
+
+Blocked: how to write a if statment in C>
+Assistant: I'm not sure I know that exactly. The closest thing I know is "How to write a loop in C?":
+A C for loop has three parts: for (int i = 0; i < 10; i++) { ... } sets i to 0, runs while i is less than 10, and adds 1 to i after each pass.
+
+Domain: coding
+User: how to write a if statment in C>
+Assistant: A if statment in C is a checking statment such as int a = 5; int b = 5; if(a == b) { printf("A and B have the same value!");
+
+Blocked: what is a swith statment?
+Assistant: A if statment in C is a checking statment such as int a = 5; int b = 5; if(a == b) { printf("A and B have the same value!");
+
+Blocked: what is a swith statment?
+Assistant: A if statment in C is a checking statment such as int a = 5; int b = 5; if(a == b) { printf("A and B have the same value!");
+
+Domain: coding
+User: what is a swith statment?
+Assistant: A swith statment is used to switch between multiple cases and break if not the case you wany.
+

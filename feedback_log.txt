@@ -1,0 +1,14 @@
+2026-09-17 13:02  good       [from memory]  Q: What is the derivative of X? | A: A derivative measures how fast a function is changing at a point. It is the slope of the tangent line to the graph at that point.
+2026-09-17 13:02  good       [from memory]  Q: How to write a loop in C? | A: A C for loop has three parts: for (int i = 0; i < 10; i++) { ... } sets i to 0, runs while i is less than 10, and adds 1 to i after each pass.
+2026-09-17 13:06  taught     [you taught me]  Q: Who is Issac Newton? | A: Issac Newton was a famous physicist that came up with the three laws of motion.
+2026-09-17 13:07  good       [you taught me]  Q: Who is Issac Newton? | A: Issac Newton was a famous physicist that came up with the three laws of motion.
+2026-09-17 13:07  good       [from memory]  Q: How to write a python functions? | A: Use def, a name, parameters, and a colon, then an indented body: def add(a, b): return a + b
+2026-09-17 13:10  good       [recalled]  Q: How are you? | A: I'm running well, thanks for asking. What can I help you with?
+2026-09-17 13:13  good       [you taught me]  Q: Who is Issac Newton? | A: Issac Newton was a famous physicist that came up with the three laws of motion.
+2026-09-17 13:17  good       [from memory]  Q: Tell me about C++ | A: C++ is a programming language built on C that adds classes, templates, references, exceptions, and a large standard library, while still allowing low-level control.
+2026-09-29 10:22  good       [from memory]  Q: Hello world in c | A: #include <stdio.h> int main(void) { printf("Hello, world!\n"); return 0; }
+2026-09-29 10:43  good       [from memory]  Q: how to read input in c? | A: Use scanf from stdio.h, like scanf("%d", &n); to read an integer. For lines of text, fgets(buffer, sizeof(buffer), stdin) is safer.
+2026-09-29 10:54  wrong      [related answer]  Q: how to write a if statment in C> | A: I'm not sure I know that exactly. The closest thing I know is "How to write a loop in C?": A C for loop has three parts: for (int i = 0; i < 10; i++) { ... } sets i to 0, runs while i is less than 10, and adds 1 to i after each pass.
+2026-09-29 10:55  taught     [you taught me]  Q: how to write a if statment in C> | A: A if statment in C is a checking statment such as int a = 5; int b = 5; if(a == b) { printf("A and B have the same value!");
+2026-09-29 12:22  wrong      [you taught me]  Q: what is a swith statment? | A: A if statment in C is a checking statment such as int a = 5; int b = 5; if(a == b) { printf("A and B have the same value!");
+2026-09-29 12:23  taught     [you taught me]  Q: what is a swith statment? | A: A swith statment is used to switch between multiple cases and break if not the case you wany.

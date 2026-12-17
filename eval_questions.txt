@@ -1,0 +1,238 @@
+# Held-out evaluation questions. NOT used for training or the knowledge
+# base. Each question is a rephrasing of something the corpora cover (or,
+# in the "unknown" group, something they don't). A reply counts as correct
+# when it contains at least one of the Expect keywords (case-insensitive).
+# "Expect: UNKNOWN" means the right behavior is to say it doesn't know.
+
+Q: Can you tell me what a prime number is?
+Expect: divisors | divisible
+Domain: math
+
+Q: explain the pythagorean theorem to me
+Expect: squared | hypotenuse
+Domain: math
+
+Q: how do I work out the area of a circle
+Expect: pi
+Domain: math
+
+Q: whats the derivative of sin x
+Expect: cos
+Domain: math
+
+Q: How does the chain rule work?
+Expect: f'(g(x))
+Domain: math
+
+Q: Define the median of a data set.
+Expect: middle
+Domain: math
+
+Q: What does the quadratic formula say?
+Expect: 4ac
+Domain: math
+
+Q: What's a factorial
+Expect: product
+Domain: math
+
+Q: tell me about logarithms
+Expect: power
+Domain: math
+
+Q: What is the volume formula for a sphere?
+Expect: 4/3 | (4/3)
+Domain: math
+
+Q: how do you find the slope between two points
+Expect: change in y | y2 - y1
+Domain: math
+
+Q: What does standard deviation measure?
+Expect: spread
+Domain: math
+
+Q: How do I divide one fraction by another?
+Expect: reciprocal
+Domain: math
+
+Q: What is the integral of cos x?
+Expect: sin x
+Domain: math
+
+Q: what is a matrix determinant
+Expect: ad - bc
+Domain: math
+
+Q: What is 12 times 12?
+Expect: 144
+Domain: math
+
+Q: What is 37 * 49?
+Expect: 1813
+Domain: math
+
+Q: calculate (15 + 5) / 4
+Expect: 5
+Domain: math
+
+Q: What is 18% of 250?
+Expect: 45
+Domain: math
+
+Q: What is the square root of 196?
+Expect: 14
+Domain: math
+
+Q: State Newton's second law.
+Expect: F = ma | mass times acceleration
+Domain: physics
+
+Q: what's the formula for kinetic energy
+Expect: velocity squared | 1/2
+Domain: physics
+
+Q: Explain Ohm's law
+Expect: V = IR | resistance
+Domain: physics
+
+Q: how fast does light travel
+Expect: 300,000
+Domain: physics
+
+Q: Why is the sky blue?
+Expect: scatter
+Domain: physics
+
+Q: What is the difference between mass and weight?
+Expect: gravity
+Domain: physics
+
+Q: What causes the seasons on Earth?
+Expect: tilt
+Domain: physics
+
+Q: What's entropy?
+Expect: disorder | arrangements
+Domain: physics
+
+Q: Describe the Doppler effect
+Expect: frequency
+Domain: physics
+
+Q: how does a transformer change voltage
+Expect: coil | turns
+Domain: physics
+
+Q: What is momentum equal to?
+Expect: mass | velocity
+Domain: physics
+
+Q: explain refraction
+Expect: bend
+Domain: physics
+
+Q: What does E = mc^2 mean?
+Expect: mass
+Domain: physics
+
+Q: What is the unit of power?
+Expect: watt
+Domain: physics
+
+Q: What is half life in radioactive decay?
+Expect: half
+Domain: physics
+
+Q: What is a pointer?
+Expect: address
+Domain: coding
+
+Q: how do I free memory in C
+Expect: free
+Domain: coding
+
+Q: What's the difference between a list and a tuple in Python?
+Expect: changed | cannot be changed
+Domain: coding
+
+Q: explain recursion
+Expect: calls itself
+Domain: coding
+
+Q: What is Big O notation used for?
+Expect: grows
+Domain: coding
+
+Q: How does binary search work?
+Expect: sorted | middle
+Domain: coding
+
+Q: What is a segfault?
+Expect: memory
+Domain: coding
+
+Q: How do I print hello world in python
+Expect: print(
+Domain: coding
+
+Q: What is a class in C++?
+Expect: member
+Domain: coding
+
+Q: what does git commit do
+Expect: snapshot
+Domain: coding
+
+Q: What is a hash table?
+Expect: hash function | key
+Domain: coding
+
+Q: What is a smart pointer in C++?
+Expect: frees | owns
+Domain: coding
+
+Q: How do I read a file in Python?
+Expect: open(
+Domain: coding
+
+Q: What is a mutex?
+Expect: lock
+Domain: coding
+
+Q: What is a stack data structure?
+Expect: last-in
+Domain: coding
+
+Q: Who are you?
+Expect: Sayla
+Domain: base
+
+Q: How can I teach you?
+Expect: Actually
+Domain: base
+
+Q: thanks a lot
+Expect: welcome | help
+Domain: base
+
+Q: What is the capital of France?
+Expect: UNKNOWN
+Domain: unknown
+
+Q: Who won the World Cup in 2014?
+Expect: UNKNOWN
+Domain: unknown
+
+Q: What is a good recipe for lasagna?
+Expect: UNKNOWN
+Domain: unknown
+
+Q: How tall is Mount Everest?
+Expect: UNKNOWN
+Domain: unknown
+
+Q: What is photosynthesis?
+Expect: UNKNOWN
+Domain: unknown
+

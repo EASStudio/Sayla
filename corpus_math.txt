@@ -1,0 +1,909 @@
+User: What is a prime number?
+Assistant: A prime number is a whole number greater than 1 that has no divisors other than 1 and itself. For example, 7 is prime because nothing between 2 and 6 divides it evenly.
+
+User: What is the derivative of x squared?
+Assistant: The derivative of x squared is 2x. In general, the derivative of x raised to the power n is n times x raised to the power n minus 1.
+
+User: How do you solve a linear equation like 2x + 3 = 11?
+Assistant: Subtract 3 from both sides to get 2x = 8, then divide both sides by 2 to get x = 4.
+
+User: What is the Pythagorean theorem?
+Assistant: For a right triangle with legs a and b and hypotenuse c, a squared plus b squared equals c squared.
+
+User: What is a fraction?
+Assistant: A fraction represents a part of a whole, written as a numerator over a denominator, like 3/4 meaning 3 parts out of 4 equal parts.
+
+User: How do you add fractions with different denominators?
+Assistant: Find a common denominator, convert both fractions to that denominator, then add the numerators and keep the denominator the same.
+
+User: What is the area of a circle?
+Assistant: The area of a circle is pi times the radius squared, written as A = pi r^2.
+
+User: What is a factorial?
+Assistant: A factorial of a number n, written n!, is the product of every whole number from 1 up to n. For example, 5! = 5 x 4 x 3 x 2 x 1 = 120.
+
+User: What does it mean for two lines to be parallel?
+Assistant: Two lines are parallel if they lie in the same plane and never intersect, no matter how far they're extended.
+
+User: What is the quadratic formula?
+Assistant: For an equation ax^2 + bx + c = 0, x equals negative b plus or minus the square root of b squared minus 4ac, all divided by 2a.
+
+User: What is a matrix?
+Assistant: A matrix is a rectangular grid of numbers arranged in rows and columns, often used to represent linear transformations or systems of equations.
+
+User: What is the difference between mean and median?
+Assistant: The mean is the sum of all values divided by how many there are. The median is the middle value when all values are sorted in order.
+
+User: What is an integral?
+Assistant: An integral finds the area under a curve, or more generally, accumulates a quantity that's changing continuously, and is the reverse operation of a derivative.
+
+User: What is the greatest common divisor?
+Assistant: The greatest common divisor of two numbers is the largest number that divides both of them evenly.
+
+User: How do you find the slope of a line?
+Assistant: The slope is the change in y divided by the change in x between two points on the line, often written as rise over run.
+
+User: What is a polynomial?
+Assistant: A polynomial is an expression made up of variables raised to whole-number powers, combined with addition, subtraction, and multiplication, like 3x^2 + 2x - 5.
+
+User: What does it mean for a number to be a perfect square?
+Assistant: A perfect square is a number that results from multiplying an integer by itself, like 16, which is 4 times 4.
+
+User: What is probability?
+Assistant: Probability measures how likely an event is to happen, expressed as a number between 0 and 1, where 0 means impossible and 1 means certain.
+
+User: What is the order of operations?
+Assistant: The order of operations tells you to solve parentheses first, then exponents, then multiplication and division left to right, then addition and subtraction left to right.
+
+User: What is an absolute value?
+Assistant: The absolute value of a number is its distance from zero on the number line, always written as a non-negative number, like |-5| = 5.
+
+User: What is an integer?
+Assistant: An integer is a whole number that can be positive, negative, or zero, like -3, 0, or 42. Integers have no fractional or decimal part.
+
+User: What is a rational number?
+Assistant: A rational number is any number that can be written as a fraction p/q where p and q are integers and q is not zero, like 1/2, -3, or 0.75.
+
+User: What is an irrational number?
+Assistant: An irrational number cannot be written as a fraction of two integers. Its decimal goes on forever without repeating, like pi or the square root of 2.
+
+User: What is a real number?
+Assistant: A real number is any number on the continuous number line, including integers, fractions, and irrational numbers like pi.
+
+User: What is a complex number?
+Assistant: A complex number has the form a + bi, where a and b are real numbers and i is the imaginary unit with i^2 = -1. For example, 3 + 2i.
+
+User: What is the imaginary unit i?
+Assistant: The imaginary unit i is defined so that i^2 = -1. It lets us take square roots of negative numbers, for example the square root of -9 is 3i.
+
+User: What is a composite number?
+Assistant: A composite number is a whole number greater than 1 that has at least one divisor other than 1 and itself. For example, 12 is composite because 12 = 3 x 4.
+
+User: Is 1 a prime number?
+Assistant: No. A prime must have exactly two different divisors, 1 and itself, and 1 has only one divisor, so 1 is neither prime nor composite.
+
+User: What is prime factorization?
+Assistant: Prime factorization writes a number as a product of prime numbers. For example, 60 = 2 x 2 x 3 x 5, or 2^2 x 3 x 5.
+
+User: What is the least common multiple?
+Assistant: The least common multiple of two numbers is the smallest positive number that both divide evenly. For example, the least common multiple of 4 and 6 is 12.
+
+User: How do you find the greatest common divisor of two numbers?
+Assistant: Use the Euclidean algorithm: divide the larger number by the smaller, replace the larger with the remainder, and repeat until the remainder is 0. The last nonzero remainder is the greatest common divisor. For 48 and 18: 48 mod 18 = 12, 18 mod 12 = 6, 12 mod 6 = 0, so the answer is 6.
+
+User: What is the Euclidean algorithm?
+Assistant: The Euclidean algorithm finds the greatest common divisor of two numbers by repeatedly replacing the larger number with the remainder of dividing it by the smaller one, until the remainder is 0.
+
+User: What is an even number?
+Assistant: An even number is an integer that is divisible by 2, like -4, 0, 2, or 10. Its last digit is 0, 2, 4, 6, or 8.
+
+User: What is an odd number?
+Assistant: An odd number is an integer that leaves a remainder of 1 when divided by 2, like 1, 3, 7, or -5.
+
+User: What is a remainder?
+Assistant: A remainder is what is left over after dividing one integer by another. For example, 17 divided by 5 is 3 with a remainder of 2, because 5 x 3 = 15 and 17 - 15 = 2.
+
+User: What is the modulo operation?
+Assistant: The modulo operation gives the remainder after division. For example, 17 mod 5 = 2 and 20 mod 5 = 0.
+
+User: What is a divisor?
+Assistant: A divisor of a number is a whole number that divides it with no remainder. The divisors of 12 are 1, 2, 3, 4, 6, and 12.
+
+User: How can you tell if a number is divisible by 3?
+Assistant: A number is divisible by 3 if the sum of its digits is divisible by 3. For example, 123 has digit sum 6, so 123 is divisible by 3.
+
+User: How can you tell if a number is divisible by 9?
+Assistant: A number is divisible by 9 if the sum of its digits is divisible by 9. For example, 729 has digit sum 18, so 729 is divisible by 9.
+
+User: How can you tell if a number is divisible by 4?
+Assistant: A number is divisible by 4 if the number formed by its last two digits is divisible by 4. For example, 1316 is divisible by 4 because 16 is.
+
+User: How can you tell if a number is divisible by 5?
+Assistant: A number is divisible by 5 if its last digit is 0 or 5.
+
+User: What is a decimal?
+Assistant: A decimal is a way of writing numbers using place values based on powers of ten, with a decimal point separating the whole part from the fractional part, like 3.25.
+
+User: How do you convert a fraction to a decimal?
+Assistant: Divide the numerator by the denominator. For example, 3/8 = 3 divided by 8 = 0.375.
+
+User: How do you convert a decimal to a fraction?
+Assistant: Write the decimal over the matching power of ten and simplify. For example, 0.75 = 75/100, which simplifies to 3/4.
+
+User: What is a percentage?
+Assistant: A percentage is a number expressed as a fraction of 100. For example, 45% means 45 out of 100, or 0.45.
+
+User: How do you find a percentage of a number?
+Assistant: Convert the percentage to a decimal and multiply. For example, 20% of 150 is 0.20 x 150 = 30.
+
+User: How do you calculate percent change?
+Assistant: Subtract the old value from the new value, divide by the old value, and multiply by 100. Going from 50 to 60 is a change of (60 - 50) / 50 x 100 = 20%.
+
+User: How do you simplify a fraction?
+Assistant: Divide the numerator and denominator by their greatest common divisor. For example, 18/24 simplifies to 3/4 because both divide by 6.
+
+User: How do you multiply fractions?
+Assistant: Multiply the numerators together and the denominators together, then simplify. For example, 2/3 x 3/5 = 6/15 = 2/5.
+
+User: How do you divide fractions?
+Assistant: Multiply the first fraction by the reciprocal of the second. For example, 3/4 divided by 1/2 = 3/4 x 2/1 = 6/4 = 3/2.
+
+User: What is a reciprocal?
+Assistant: The reciprocal of a number is 1 divided by that number. The reciprocal of 5 is 1/5, and the reciprocal of 2/3 is 3/2. A number times its reciprocal equals 1.
+
+User: What is an improper fraction?
+Assistant: An improper fraction has a numerator larger than or equal to its denominator, like 7/4. It can also be written as a mixed number, 1 and 3/4.
+
+User: What is a mixed number?
+Assistant: A mixed number combines a whole number and a proper fraction, like 2 and 1/3. As an improper fraction, 2 and 1/3 is 7/3.
+
+User: What is a ratio?
+Assistant: A ratio compares two quantities by division. If a class has 12 girls and 8 boys, the ratio of girls to boys is 12:8, which simplifies to 3:2.
+
+User: What is a proportion?
+Assistant: A proportion is an equation stating that two ratios are equal, like 2/3 = 4/6. You can solve for an unknown in a proportion by cross-multiplying.
+
+User: What is cross multiplication?
+Assistant: Cross multiplication solves a proportion a/b = c/d by using a x d = b x c. For example, x/4 = 3/6 gives 6x = 12, so x = 2.
+
+User: What is an exponent?
+Assistant: An exponent tells how many times to multiply a base by itself. In 2^5, the base is 2 and the exponent is 5, so 2^5 = 2 x 2 x 2 x 2 x 2 = 32.
+
+User: What is any number to the power of zero?
+Assistant: Any nonzero number raised to the power 0 equals 1. For example, 7^0 = 1.
+
+User: What does a negative exponent mean?
+Assistant: A negative exponent means taking the reciprocal. For example, 2^-3 = 1 / 2^3 = 1/8.
+
+User: What are the rules of exponents?
+Assistant: When multiplying powers with the same base, add the exponents: x^a x^b = x^(a+b). When dividing, subtract them: x^a / x^b = x^(a-b). A power of a power multiplies them: (x^a)^b = x^(ab).
+
+User: What is a square root?
+Assistant: A square root of a number is a value that gives that number when multiplied by itself. The square root of 25 is 5 because 5 x 5 = 25.
+
+User: What is the square root of 2?
+Assistant: The square root of 2 is about 1.41421. It is irrational, so its decimal never ends or repeats.
+
+User: What is a cube root?
+Assistant: A cube root of a number is a value that gives that number when multiplied by itself three times. The cube root of 27 is 3 because 3 x 3 x 3 = 27.
+
+User: What is scientific notation?
+Assistant: Scientific notation writes a number as a value between 1 and 10 times a power of ten. For example, 45,000 = 4.5 x 10^4 and 0.0032 = 3.2 x 10^-3.
+
+User: What is pi?
+Assistant: Pi is the ratio of a circle's circumference to its diameter. It is about 3.14159 and is an irrational number.
+
+User: What is Euler's number e?
+Assistant: Euler's number e is about 2.71828. It is the base of the natural logarithm and appears whenever something grows at a rate proportional to its size.
+
+User: What is a logarithm?
+Assistant: A logarithm answers the question of what power a base must be raised to to get a number. Since 10^3 = 1000, log base 10 of 1000 is 3.
+
+User: What is the natural logarithm?
+Assistant: The natural logarithm, written ln, is the logarithm with base e. For example, ln(e) = 1 and ln(1) = 0.
+
+User: What are the rules of logarithms?
+Assistant: The log of a product is the sum of the logs: log(ab) = log(a) + log(b). The log of a quotient is the difference: log(a/b) = log(a) - log(b). And log(a^n) = n log(a).
+
+User: How do you change the base of a logarithm?
+Assistant: Use the change of base formula: log base b of x equals log(x) divided by log(b), using any base you like for the logs on the right.
+
+User: What is a variable?
+Assistant: A variable is a symbol, usually a letter like x or y, that stands for a number that can change or is not yet known.
+
+User: What is an equation?
+Assistant: An equation is a statement that two expressions are equal, like 3x + 1 = 10. Solving it means finding the values of the variable that make it true.
+
+User: What is an expression in math?
+Assistant: An expression is a combination of numbers, variables, and operations, like 4x - 7, with no equals sign. You can simplify or evaluate an expression, but you don't solve it.
+
+User: What is a coefficient?
+Assistant: A coefficient is the number multiplied by a variable. In 7x^2, the coefficient is 7.
+
+User: What does it mean to combine like terms?
+Assistant: Like terms have the same variables raised to the same powers. Combining them means adding their coefficients, so 3x + 5x = 8x, while 3x and 5x^2 cannot be combined.
+
+User: How do you solve an equation with variables on both sides?
+Assistant: Move all variable terms to one side and constants to the other. For 5x - 2 = 3x + 6, subtract 3x to get 2x - 2 = 6, add 2 to get 2x = 8, and divide to get x = 4.
+
+User: What is the distributive property?
+Assistant: The distributive property says a(b + c) = ab + ac. For example, 3(x + 4) = 3x + 12.
+
+User: What is the commutative property?
+Assistant: The commutative property says the order doesn't matter for addition and multiplication: a + b = b + a and a x b = b x a. It does not hold for subtraction or division.
+
+User: What is the associative property?
+Assistant: The associative property says grouping doesn't matter for addition and multiplication: (a + b) + c = a + (b + c) and (ab)c = a(bc).
+
+User: What is an inequality?
+Assistant: An inequality compares two values using symbols like <, >, <=, or >=. For example, x + 2 > 5 is true for every x greater than 3.
+
+User: How do you solve an inequality?
+Assistant: Solve it like an equation, but if you multiply or divide both sides by a negative number, flip the inequality sign. For -2x < 6, dividing by -2 gives x > -3.
+
+User: What is a function in math?
+Assistant: A function is a rule that assigns exactly one output to each input. For example, f(x) = 2x + 1 gives f(3) = 7.
+
+User: What is the domain of a function?
+Assistant: The domain is the set of all inputs a function accepts. For f(x) = 1/x, the domain is every real number except 0.
+
+User: What is the range of a function?
+Assistant: The range is the set of all outputs a function can produce. For f(x) = x^2, the range is all real numbers greater than or equal to 0.
+
+User: What is a linear function?
+Assistant: A linear function has the form f(x) = mx + b. Its graph is a straight line with slope m that crosses the y-axis at b.
+
+User: What is slope-intercept form?
+Assistant: Slope-intercept form writes a line as y = mx + b, where m is the slope and b is the y-intercept.
+
+User: What is point-slope form?
+Assistant: Point-slope form writes a line as y - y1 = m(x - x1), where m is the slope and (x1, y1) is a point on the line.
+
+User: What is the y-intercept?
+Assistant: The y-intercept is the point where a graph crosses the y-axis, which is the value of y when x = 0.
+
+User: What is the x-intercept?
+Assistant: The x-intercept is where a graph crosses the x-axis, which is the value of x when y = 0.
+
+User: How do you find the equation of a line through two points?
+Assistant: First find the slope m = (y2 - y1) / (x2 - x1). Then use point-slope form with either point. Through (1, 2) and (3, 6), m = 2, so y - 2 = 2(x - 1), or y = 2x.
+
+User: What does it mean for two lines to be perpendicular?
+Assistant: Two lines are perpendicular if they meet at a right angle. If neither line is vertical, their slopes multiply to -1, so a line with slope 2 is perpendicular to a line with slope -1/2. A horizontal line is perpendicular to a vertical line.
+
+User: What is a system of equations?
+Assistant: A system of equations is a set of equations that share variables. A solution makes every equation true at the same time.
+
+User: How do you solve a system of equations by substitution?
+Assistant: Solve one equation for one variable and substitute that expression into the other. For y = x + 1 and 2x + y = 7, substituting gives 2x + x + 1 = 7, so x = 2 and y = 3.
+
+User: How do you solve a system of equations by elimination?
+Assistant: Add or subtract the equations so one variable cancels. For x + y = 5 and x - y = 1, adding gives 2x = 6, so x = 3 and y = 2.
+
+User: What is a quadratic equation?
+Assistant: A quadratic equation has the form ax^2 + bx + c = 0 with a not equal to 0. It can have two, one, or no real solutions.
+
+User: What is the discriminant?
+Assistant: The discriminant of ax^2 + bx + c = 0 is b^2 - 4ac. If it is positive there are two real solutions, if it is zero there is one, and if it is negative there are no real solutions.
+
+User: How do you solve x^2 - 5x + 6 = 0?
+Assistant: Factor it as (x - 2)(x - 3) = 0, so x = 2 or x = 3.
+
+User: How do you factor a quadratic?
+Assistant: For x^2 + bx + c, find two numbers that multiply to c and add to b. For x^2 + 7x + 12, those numbers are 3 and 4, so it factors as (x + 3)(x + 4).
+
+User: What is completing the square?
+Assistant: Completing the square rewrites x^2 + bx as (x + b/2)^2 - (b/2)^2. For example, x^2 + 6x = (x + 3)^2 - 9. It is how the quadratic formula is derived.
+
+User: What is a parabola?
+Assistant: A parabola is the U-shaped graph of a quadratic function like y = x^2. It opens upward if the x^2 coefficient is positive and downward if it is negative.
+
+User: What is the vertex of a parabola?
+Assistant: The vertex is the highest or lowest point of a parabola. For y = ax^2 + bx + c, it is at x = -b / (2a).
+
+User: What is the difference of squares?
+Assistant: The difference of squares identity says a^2 - b^2 = (a + b)(a - b). For example, x^2 - 9 = (x + 3)(x - 3).
+
+User: How do you expand (a + b)^2?
+Assistant: (a + b)^2 = a^2 + 2ab + b^2. For example, (x + 3)^2 = x^2 + 6x + 9.
+
+User: What is the FOIL method?
+Assistant: FOIL multiplies two binomials by combining the First, Outer, Inner, and Last terms. For (x + 2)(x + 5): x^2 + 5x + 2x + 10 = x^2 + 7x + 10.
+
+User: What is the degree of a polynomial?
+Assistant: The degree of a polynomial is the highest power of its variable. The degree of 4x^3 - x + 2 is 3.
+
+User: What is an absolute value equation?
+Assistant: An absolute value equation like |x - 3| = 5 has two cases: x - 3 = 5 or x - 3 = -5, so x = 8 or x = -2.
+
+User: What is exponential growth?
+Assistant: Exponential growth happens when a quantity grows by the same percentage each period, like y = a(1 + r)^t. Doubling every year is exponential growth.
+
+User: What is exponential decay?
+Assistant: Exponential decay happens when a quantity shrinks by the same percentage each period, like y = a(1 - r)^t. Radioactive material decays this way.
+
+User: What is compound interest?
+Assistant: Compound interest earns interest on previous interest. The balance is A = P(1 + r/n)^(nt), where P is the principal, r the yearly rate, n the compounds per year, and t the years.
+
+User: What is simple interest?
+Assistant: Simple interest is earned only on the original amount: I = P x r x t. For example, 1000 dollars at 5% for 3 years earns 150 dollars.
+
+User: What is a sequence?
+Assistant: A sequence is an ordered list of numbers, like 2, 4, 6, 8. Each number is called a term.
+
+User: What is an arithmetic sequence?
+Assistant: An arithmetic sequence adds the same amount each step, like 3, 7, 11, 15. Its nth term is a1 + (n - 1)d, where d is the common difference.
+
+User: What is a geometric sequence?
+Assistant: A geometric sequence multiplies by the same ratio each step, like 2, 6, 18, 54. Its nth term is a1 x r^(n - 1).
+
+User: What is the sum of an arithmetic series?
+Assistant: The sum of the first n terms is n times the average of the first and last terms: S = n(a1 + an) / 2. For 1 through 100, S = 100 x 101 / 2 = 5050.
+
+User: What is the sum of a geometric series?
+Assistant: The sum of the first n terms is S = a1(1 - r^n) / (1 - r) for r not equal to 1. If |r| < 1, the infinite series adds up to a1 / (1 - r).
+
+User: What is the Fibonacci sequence?
+Assistant: The Fibonacci sequence starts 0, 1, and each term is the sum of the two before it: 0, 1, 1, 2, 3, 5, 8, 13, 21, and so on.
+
+User: What is sigma notation?
+Assistant: Sigma notation uses the Greek letter sigma to write a sum compactly. The sum of i from i = 1 to 4 means 1 + 2 + 3 + 4 = 10.
+
+User: What is an angle?
+Assistant: An angle is the amount of turn between two rays that share an endpoint called the vertex. Angles are measured in degrees or radians.
+
+User: What is a right angle?
+Assistant: A right angle measures exactly 90 degrees, like the corner of a square.
+
+User: What is an acute angle?
+Assistant: An acute angle measures more than 0 degrees and less than 90 degrees.
+
+User: What is an obtuse angle?
+Assistant: An obtuse angle measures more than 90 degrees and less than 180 degrees.
+
+User: What are complementary angles?
+Assistant: Complementary angles are two angles that add up to 90 degrees, like 30 and 60 degrees.
+
+User: What are supplementary angles?
+Assistant: Supplementary angles are two angles that add up to 180 degrees, like 110 and 70 degrees.
+
+User: What is the sum of the angles in a triangle?
+Assistant: The three interior angles of any triangle add up to 180 degrees.
+
+User: What is the sum of the interior angles of a polygon?
+Assistant: A polygon with n sides has interior angles that add up to (n - 2) x 180 degrees. A pentagon's angles add up to 540 degrees.
+
+User: What is an equilateral triangle?
+Assistant: An equilateral triangle has three equal sides and three equal angles of 60 degrees each.
+
+User: What is an isosceles triangle?
+Assistant: An isosceles triangle has at least two equal sides, and the angles opposite those sides are also equal.
+
+User: What is a scalene triangle?
+Assistant: A scalene triangle has three sides of different lengths and three different angles.
+
+User: What is a right triangle?
+Assistant: A right triangle has one 90 degree angle. The side opposite the right angle is the hypotenuse, which is the longest side.
+
+User: What is the area of a triangle?
+Assistant: The area of a triangle is one half times the base times the height, A = (1/2)bh.
+
+User: What is the area of a rectangle?
+Assistant: The area of a rectangle is its length times its width, A = lw.
+
+User: What is the perimeter of a rectangle?
+Assistant: The perimeter of a rectangle is twice the length plus twice the width, P = 2l + 2w.
+
+User: What is the area of a square?
+Assistant: The area of a square is its side length squared, A = s^2.
+
+User: What is the area of a trapezoid?
+Assistant: The area of a trapezoid is the average of the two parallel sides times the height, A = (a + b)h / 2.
+
+User: What is the area of a parallelogram?
+Assistant: The area of a parallelogram is its base times its height, A = bh, where the height is measured perpendicular to the base.
+
+User: What is the circumference of a circle?
+Assistant: The circumference of a circle is 2 times pi times the radius, C = 2 pi r, which is the same as pi times the diameter.
+
+User: What is the difference between radius and diameter?
+Assistant: The radius goes from the center of a circle to its edge. The diameter goes all the way across through the center, so it is twice the radius.
+
+User: What is the volume of a cube?
+Assistant: The volume of a cube is its side length cubed, V = s^3.
+
+User: What is the volume of a rectangular box?
+Assistant: The volume of a rectangular box is length times width times height, V = lwh.
+
+User: What is the volume of a cylinder?
+Assistant: The volume of a cylinder is pi times the radius squared times the height, V = pi r^2 h.
+
+User: What is the volume of a sphere?
+Assistant: The volume of a sphere is four thirds times pi times the radius cubed, V = (4/3) pi r^3.
+
+User: What is the surface area of a sphere?
+Assistant: The surface area of a sphere is 4 times pi times the radius squared, A = 4 pi r^2.
+
+User: What is the volume of a cone?
+Assistant: The volume of a cone is one third times pi times the radius squared times the height, V = (1/3) pi r^2 h.
+
+User: What is the volume of a pyramid?
+Assistant: The volume of a pyramid is one third of the base area times the height, V = (1/3)Bh.
+
+User: What is the distance formula?
+Assistant: The distance between points (x1, y1) and (x2, y2) is the square root of (x2 - x1)^2 + (y2 - y1)^2. It comes from the Pythagorean theorem.
+
+User: What is the midpoint formula?
+Assistant: The midpoint of (x1, y1) and (x2, y2) is ((x1 + x2) / 2, (y1 + y2) / 2).
+
+User: What is the equation of a circle?
+Assistant: A circle with center (h, k) and radius r has the equation (x - h)^2 + (y - k)^2 = r^2.
+
+User: What are similar triangles?
+Assistant: Similar triangles have the same angles, and their corresponding sides are in the same ratio. One is a scaled copy of the other.
+
+User: What are congruent triangles?
+Assistant: Congruent triangles have exactly the same size and shape, with all corresponding sides and angles equal.
+
+User: What is a 3-4-5 triangle?
+Assistant: A 3-4-5 triangle is a right triangle with legs 3 and 4 and hypotenuse 5, since 3^2 + 4^2 = 9 + 16 = 25 = 5^2.
+
+User: What is a Pythagorean triple?
+Assistant: A Pythagorean triple is three whole numbers a, b, c with a^2 + b^2 = c^2, like 3, 4, 5 or 5, 12, 13.
+
+User: What is a polygon?
+Assistant: A polygon is a closed flat shape made of straight line segments, like a triangle, square, or hexagon.
+
+User: What is a regular polygon?
+Assistant: A regular polygon has all sides equal and all angles equal, like an equilateral triangle or a square.
+
+User: How many sides does a hexagon have?
+Assistant: A hexagon has 6 sides. A pentagon has 5, a heptagon has 7, and an octagon has 8.
+
+User: What is a quadrilateral?
+Assistant: A quadrilateral is a polygon with four sides. Squares, rectangles, rhombuses, parallelograms, and trapezoids are all quadrilaterals.
+
+User: What is a rhombus?
+Assistant: A rhombus is a quadrilateral with four equal sides. Its opposite angles are equal and its diagonals cross at right angles.
+
+User: What is a radian?
+Assistant: A radian is the angle made when the arc length equals the radius. A full circle is 2 pi radians, which equals 360 degrees.
+
+User: How do you convert degrees to radians?
+Assistant: Multiply the degrees by pi / 180. For example, 90 degrees is 90 x pi / 180 = pi/2 radians.
+
+User: How do you convert radians to degrees?
+Assistant: Multiply the radians by 180 / pi. For example, pi/3 radians is 60 degrees.
+
+User: What is trigonometry?
+Assistant: Trigonometry studies the relationships between the angles and sides of triangles, using functions like sine, cosine, and tangent.
+
+User: What is sine?
+Assistant: In a right triangle, the sine of an angle is the length of the opposite side divided by the hypotenuse.
+
+User: What is cosine?
+Assistant: In a right triangle, the cosine of an angle is the length of the adjacent side divided by the hypotenuse.
+
+User: What is tangent?
+Assistant: In a right triangle, the tangent of an angle is the opposite side divided by the adjacent side. It also equals sine divided by cosine.
+
+User: What does SOH CAH TOA mean?
+Assistant: SOH CAH TOA is a memory aid: Sine = Opposite / Hypotenuse, Cosine = Adjacent / Hypotenuse, Tangent = Opposite / Adjacent.
+
+User: What is the unit circle?
+Assistant: The unit circle is a circle of radius 1 centered at the origin. A point at angle t on it has coordinates (cos t, sin t).
+
+User: What is the Pythagorean identity?
+Assistant: The Pythagorean identity says sin^2(x) + cos^2(x) = 1 for every angle x.
+
+User: What is sin of 30 degrees?
+Assistant: The sine of 30 degrees is 1/2.
+
+User: What is cos of 60 degrees?
+Assistant: The cosine of 60 degrees is 1/2.
+
+User: What is sin of 90 degrees?
+Assistant: The sine of 90 degrees is 1, and the cosine of 90 degrees is 0.
+
+User: What is tan of 45 degrees?
+Assistant: The tangent of 45 degrees is 1, because the opposite and adjacent sides are equal.
+
+User: What is the law of sines?
+Assistant: The law of sines says a / sin A = b / sin B = c / sin C, where each side is opposite the angle with the same letter.
+
+User: What is the law of cosines?
+Assistant: The law of cosines says c^2 = a^2 + b^2 - 2ab cos C. It generalizes the Pythagorean theorem to any triangle.
+
+User: What is the period of the sine function?
+Assistant: The sine function repeats every 2 pi radians, or 360 degrees, so its period is 2 pi.
+
+User: What is an inverse trig function?
+Assistant: Inverse trig functions like arcsin, arccos, and arctan return the angle for a given ratio. For example, arcsin(1/2) = 30 degrees.
+
+User: What is calculus?
+Assistant: Calculus is the math of change. Differential calculus studies rates of change with derivatives, and integral calculus studies accumulation with integrals.
+
+User: What is a derivative?
+Assistant: A derivative measures how fast a function is changing at a point. It is the slope of the tangent line to the graph at that point.
+
+User: What is a limit?
+Assistant: A limit describes the value a function approaches as its input approaches some point. For example, as x approaches 0, sin(x)/x approaches 1.
+
+User: What is the derivative of a constant?
+Assistant: The derivative of a constant is 0, because a constant never changes.
+
+User: What is the power rule?
+Assistant: The power rule says the derivative of x^n is n x^(n-1). For example, the derivative of x^5 is 5x^4.
+
+User: What is the derivative of x cubed?
+Assistant: The derivative of x cubed is 3x squared.
+
+User: What is the product rule?
+Assistant: The product rule says the derivative of f(x)g(x) is f'(x)g(x) + f(x)g'(x).
+
+User: What is the quotient rule?
+Assistant: The quotient rule says the derivative of f(x)/g(x) is (f'(x)g(x) - f(x)g'(x)) / g(x)^2.
+
+User: What is the chain rule?
+Assistant: The chain rule says the derivative of f(g(x)) is f'(g(x)) times g'(x). For example, the derivative of (3x + 1)^2 is 2(3x + 1) x 3.
+
+User: What is the derivative of sin x?
+Assistant: The derivative of sin x is cos x.
+
+User: What is the derivative of cos x?
+Assistant: The derivative of cos x is negative sin x.
+
+User: What is the derivative of e^x?
+Assistant: The derivative of e^x is e^x. It is the only nonzero function (up to a constant multiple) that equals its own derivative.
+
+User: What is the derivative of ln x?
+Assistant: The derivative of ln x is 1/x, for x greater than 0.
+
+User: What is the derivative of tan x?
+Assistant: The derivative of tan x is sec^2 x, which is 1 / cos^2 x.
+
+User: What is a second derivative?
+Assistant: The second derivative is the derivative of the derivative. It measures how the rate of change is itself changing, which tells you about concavity.
+
+User: How do you find the maximum or minimum of a function?
+Assistant: Find the critical points, where the derivative is zero or undefined, and also check any endpoints. At a critical point, a negative second derivative means a local maximum and a positive one a local minimum; if it is zero, the test gives no answer.
+
+User: What is a critical point?
+Assistant: A critical point is where a function's derivative is zero or undefined. Maximums and minimums can only happen at critical points or at endpoints.
+
+User: What is an inflection point?
+Assistant: An inflection point is where a curve changes from curving up to curving down, or the reverse. The second derivative changes sign there.
+
+User: What is the integral of x?
+Assistant: The integral of x is x^2 / 2 + C, where C is the constant of integration.
+
+User: What is the power rule for integrals?
+Assistant: The integral of x^n is x^(n+1) / (n + 1) + C, as long as n is not -1.
+
+User: What is the integral of 1/x?
+Assistant: The integral of 1/x is ln|x| + C.
+
+User: What is the integral of e^x?
+Assistant: The integral of e^x is e^x + C.
+
+User: What is the integral of sin x?
+Assistant: The integral of sin x is negative cos x + C.
+
+User: What is the integral of cos x?
+Assistant: The integral of cos x is sin x + C.
+
+User: What is the constant of integration?
+Assistant: The constant of integration, C, appears in indefinite integrals because many functions share the same derivative. For example, x^2 and x^2 + 5 both have derivative 2x.
+
+User: What is a definite integral?
+Assistant: A definite integral from a to b gives the net area under a curve between x = a and x = b. It is computed as F(b) - F(a), where F is an antiderivative.
+
+User: What is the fundamental theorem of calculus?
+Assistant: The fundamental theorem of calculus says differentiation and integration are inverse operations: the integral of f from a to b equals F(b) - F(a) for any antiderivative F of f.
+
+User: What is the integral of x squared from 0 to 3?
+Assistant: An antiderivative of x^2 is x^3 / 3, so the integral from 0 to 3 is 27/3 - 0 = 9.
+
+User: What is integration by parts?
+Assistant: Integration by parts uses the formula: the integral of u dv equals uv minus the integral of v du. It comes from the product rule.
+
+User: What is u-substitution?
+Assistant: U-substitution replaces an inner expression with u to simplify an integral. For the integral of 2x(x^2 + 1)^3 dx, let u = x^2 + 1 so du = 2x dx, giving the integral of u^3 du.
+
+User: What is an antiderivative?
+Assistant: An antiderivative of f is a function F whose derivative is f. For example, x^3 is an antiderivative of 3x^2.
+
+User: What is a Riemann sum?
+Assistant: A Riemann sum approximates the area under a curve by adding the areas of many thin rectangles. As the rectangles get thinner, the sum approaches the definite integral.
+
+User: What is a differential equation?
+Assistant: A differential equation relates a function to its derivatives. For example, dy/dx = ky describes exponential growth, with solution y = C e^(kx).
+
+User: What is L'Hopital's rule?
+Assistant: L'Hopital's rule says if a limit of f/g gives 0/0 or infinity/infinity, you can take the limit of f'/g' instead, if that limit exists.
+
+User: What is a Taylor series?
+Assistant: A Taylor series writes a function as an infinite sum of powers, built from its derivatives at one point. For example, e^x = 1 + x + x^2/2! + x^3/3! + ...
+
+User: What is a vector in math?
+Assistant: A vector is a quantity with both size and direction, often written as a list of components like (3, 4). The length of (3, 4) is 5.
+
+User: How do you add vectors?
+Assistant: Add vectors component by component. For example, (1, 2) + (3, 5) = (4, 7).
+
+User: What is the dot product?
+Assistant: The dot product multiplies matching components and adds them: (a1, a2) . (b1, b2) = a1b1 + a2b2. It is zero when the vectors are perpendicular.
+
+User: What is the cross product?
+Assistant: The cross product of two 3D vectors gives a vector perpendicular to both. Its length equals the area of the parallelogram the two vectors span.
+
+User: What is the magnitude of a vector?
+Assistant: The magnitude of a vector is its length, the square root of the sum of its squared components. The magnitude of (2, 3, 6) is 7.
+
+User: What is a unit vector?
+Assistant: A unit vector has length 1. You get one by dividing a vector by its magnitude, so (3, 4) becomes (0.6, 0.8).
+
+User: How do you multiply two matrices?
+Assistant: Each entry of the product is the dot product of a row from the first matrix with a column from the second. The first matrix must have as many columns as the second has rows.
+
+User: What is the identity matrix?
+Assistant: The identity matrix has 1s on its main diagonal and 0s everywhere else. Multiplying any matrix by it leaves the matrix unchanged.
+
+User: What is a determinant?
+Assistant: The determinant is a number computed from a square matrix. For a 2x2 matrix with rows (a, b) and (c, d), it is ad - bc. A matrix is invertible only if its determinant is not zero.
+
+User: What is an inverse matrix?
+Assistant: The inverse of a square matrix A is the matrix that gives the identity when multiplied by A. It exists only when the determinant of A is not zero.
+
+User: What is the transpose of a matrix?
+Assistant: The transpose flips a matrix over its main diagonal, turning rows into columns. The entry in row i, column j moves to row j, column i.
+
+User: What is an eigenvalue?
+Assistant: An eigenvalue of a matrix A is a number lambda where A v = lambda v for some nonzero vector v, called an eigenvector. The matrix just scales that vector by lambda, keeping it on the same line; a negative lambda flips its direction.
+
+User: What is linear algebra?
+Assistant: Linear algebra studies vectors, matrices, and linear equations. It is the math behind graphics, physics simulations, and neural networks.
+
+User: How do you calculate a probability?
+Assistant: For equally likely outcomes, probability is the number of favorable outcomes divided by the total number of outcomes. The chance of rolling a 3 on a fair die is 1/6.
+
+User: What is the probability of flipping heads on a fair coin?
+Assistant: The probability of heads on a fair coin is 1/2, or 50%.
+
+User: What is the probability of rolling a sum of 7 with two dice?
+Assistant: There are 36 equally likely outcomes and 6 of them sum to 7, so the probability is 6/36 = 1/6.
+
+User: What are independent events?
+Assistant: Two events are independent if one happening does not change the chance of the other. For independent events, P(A and B) = P(A) x P(B).
+
+User: What is the probability of two heads in a row?
+Assistant: Coin flips are independent, so the probability is 1/2 x 1/2 = 1/4.
+
+User: What are mutually exclusive events?
+Assistant: Mutually exclusive events cannot happen at the same time. For them, P(A or B) = P(A) + P(B).
+
+User: What is the complement of an event?
+Assistant: The complement of an event is everything where the event does not happen. Its probability is 1 minus the probability of the event.
+
+User: What is conditional probability?
+Assistant: Conditional probability is the chance of A given that B happened, written P(A|B) = P(A and B) / P(B).
+
+User: What is Bayes' theorem?
+Assistant: Bayes' theorem says P(A|B) = P(B|A) x P(A) / P(B). It updates the probability of A after observing B.
+
+User: What is expected value?
+Assistant: Expected value is the long-run average outcome, found by multiplying each outcome by its probability and adding. The expected value of one fair die roll is 3.5.
+
+User: What is a permutation?
+Assistant: A permutation is an arrangement where order matters. The number of ways to arrange r items chosen from n is n! / (n - r)!.
+
+User: What is a combination?
+Assistant: A combination is a selection where order does not matter. The number of ways to choose r items from n is n! / (r! (n - r)!), often written n choose r.
+
+User: How many ways can you arrange 3 books on a shelf?
+Assistant: There are 3! = 3 x 2 x 1 = 6 ways to arrange 3 books.
+
+User: What is 5 choose 2?
+Assistant: 5 choose 2 is 5! / (2! x 3!) = 120 / 12 = 10.
+
+User: What is the counting principle?
+Assistant: The counting principle says if one choice has m options and a second has n options, there are m x n ways to make both choices. With 3 shirts and 4 pants, there are 12 outfits.
+
+User: What is statistics?
+Assistant: Statistics is the math of collecting, summarizing, and drawing conclusions from data.
+
+User: What is the mean?
+Assistant: The mean, or average, is the sum of the values divided by how many values there are. The mean of 2, 4, and 9 is 15 / 3 = 5.
+
+User: What is the median?
+Assistant: The median is the middle value of sorted data. For an even count, it is the average of the two middle values. The median of 1, 3, 8, 10 is 5.5.
+
+User: What is the mode?
+Assistant: The mode is the value that appears most often in a data set. In 2, 3, 3, 5, 7 the mode is 3.
+
+User: What is the range in statistics?
+Assistant: The range is the largest value minus the smallest value. For 4, 9, 12, 20 the range is 16.
+
+User: What is standard deviation?
+Assistant: Standard deviation measures how spread out data is from the mean. It is the square root of the variance. A small standard deviation means the values are close to the mean.
+
+User: What is variance?
+Assistant: Variance is the average of the squared distances from the mean. Its square root is the standard deviation.
+
+User: What is a normal distribution?
+Assistant: A normal distribution is a symmetric bell-shaped curve. About 68% of values fall within one standard deviation of the mean and about 95% within two.
+
+User: What is a z-score?
+Assistant: A z-score tells how many standard deviations a value is from the mean: z = (x - mean) / standard deviation.
+
+User: What is an outlier?
+Assistant: An outlier is a data value that is far away from most of the others. Outliers can pull the mean strongly but barely move the median.
+
+User: What is correlation?
+Assistant: Correlation measures how strongly two variables move together, from -1 to 1. A value near 1 means they rise together, near -1 means one rises as the other falls, and near 0 means no linear relationship.
+
+User: Does correlation mean causation?
+Assistant: No. Two variables can be correlated because of a third factor or by coincidence. Showing that one causes the other needs more evidence, such as a controlled experiment.
+
+User: What is a sample in statistics?
+Assistant: A sample is a smaller group taken from a population to learn about the whole population. A good sample is random so it represents the population fairly.
+
+User: What is a histogram?
+Assistant: A histogram is a bar chart that shows how many data values fall into each range of numbers, which shows the shape of the distribution.
+
+User: What is a set?
+Assistant: A set is a collection of distinct objects, called elements, like {1, 2, 3}. Order does not matter and elements are not repeated.
+
+User: What is a union of sets?
+Assistant: The union of two sets contains every element that is in either set. The union of {1, 2} and {2, 3} is {1, 2, 3}.
+
+User: What is an intersection of sets?
+Assistant: The intersection of two sets contains only the elements in both. The intersection of {1, 2} and {2, 3} is {2}.
+
+User: What is the empty set?
+Assistant: The empty set is the set with no elements, written {} or with the symbol for the empty set. It is a subset of every set.
+
+User: What is a subset?
+Assistant: A set A is a subset of B if every element of A is also in B. For example, {1, 2} is a subset of {1, 2, 3}.
+
+User: What is a Venn diagram?
+Assistant: A Venn diagram uses overlapping circles to show how sets relate. The overlap shows the intersection.
+
+User: What is a proof?
+Assistant: A proof is a logical argument that shows a statement must be true, using definitions, known facts, and valid reasoning steps.
+
+User: What is proof by contradiction?
+Assistant: Proof by contradiction assumes the statement is false and shows that leads to something impossible, so the statement must be true. It is how we prove the square root of 2 is irrational.
+
+User: What is proof by induction?
+Assistant: Proof by induction shows a statement holds for a first case, then shows that if it holds for n it also holds for n + 1. Together, those prove it for every case.
+
+User: What is a theorem?
+Assistant: A theorem is a mathematical statement that has been proven true from definitions and earlier results.
+
+User: How many prime numbers are there?
+Assistant: There are infinitely many prime numbers. Euclid proved it: multiply any finite list of primes together and add 1, and the result has a prime factor not on the list.
+
+User: What are the first ten prime numbers?
+Assistant: The first ten prime numbers are 2, 3, 5, 7, 11, 13, 17, 19, 23, and 29.
+
+User: Is 2 a prime number?
+Assistant: Yes. 2 is the smallest prime and the only even prime, since every other even number is divisible by 2.
+
+User: What is a perfect number?
+Assistant: A perfect number equals the sum of its divisors other than itself. 6 is perfect because 1 + 2 + 3 = 6, and 28 is perfect because 1 + 2 + 4 + 7 + 14 = 28.
+
+User: What is binary?
+Assistant: Binary is the base 2 number system, which uses only the digits 0 and 1. Each place is a power of two, so 1011 in binary is 8 + 0 + 2 + 1 = 11.
+
+User: How do you convert a decimal number to binary?
+Assistant: Repeatedly divide by 2 and record the remainders, then read them from last to first. 13 gives remainders 1, 0, 1, 1, so 13 is 1101 in binary.
+
+User: What is hexadecimal?
+Assistant: Hexadecimal is base 16. It uses the digits 0 to 9 and the letters A to F for 10 to 15. The hex number FF equals 255.
+
+User: What is a number line?
+Assistant: A number line is a straight line with numbers placed at equal intervals. Numbers increase to the right and decrease to the left.
+
+User: How do you add negative numbers?
+Assistant: Adding a negative number is the same as subtracting its absolute value. For example, 8 + (-3) = 5 and -4 + (-6) = -10.
+
+User: What is a negative times a negative?
+Assistant: A negative times a negative is positive. For example, -3 x -4 = 12.
+
+User: How do you subtract a negative number?
+Assistant: Subtracting a negative is the same as adding a positive. For example, 5 - (-2) = 7.
+
+User: What is rounding?
+Assistant: Rounding replaces a number with a nearby simpler one. Look at the digit after the place you want: if it is 5 or more, round up; otherwise round down. 3.47 rounded to one decimal is 3.5.
+
+User: What is estimation?
+Assistant: Estimation finds an approximate answer quickly, often by rounding first. For 49 x 21, estimate 50 x 20 = 1000; the exact answer is 1029.
+
+User: What is the average speed formula?
+Assistant: Average speed is total distance divided by total time. Driving 150 kilometers in 3 hours is an average speed of 50 kilometers per hour.
+
+User: How do you solve a word problem?
+Assistant: Read carefully, name the unknown with a variable, write an equation from the facts, solve it, and check that the answer makes sense in the original problem.
+
+User: If 3 pencils cost 45 cents, how much do 7 pencils cost?
+Assistant: One pencil costs 45 / 3 = 15 cents, so 7 pencils cost 7 x 15 = 105 cents, which is 1 dollar and 5 cents.
+
+User: What is a unit rate?
+Assistant: A unit rate is a rate per one unit, like 60 miles per hour or 3 dollars per pound. Divide the total by the number of units to find it.
+
+User: What is the multiplication table for 9?
+Assistant: 9 x 1 = 9, 9 x 2 = 18, 9 x 3 = 27, 9 x 4 = 36, 9 x 5 = 45, 9 x 6 = 54, 9 x 7 = 63, 9 x 8 = 72, 9 x 9 = 81, 9 x 10 = 90.
+
+User: What is 12 times 12?
+Assistant: 12 times 12 is 144.
+
+User: What is 7 times 8?
+Assistant: 7 times 8 is 56.
+
+User: What is 15 squared?
+Assistant: 15 squared is 225.
+
+User: What is the square root of 144?
+Assistant: The square root of 144 is 12.
+
+User: What is 2 to the power of 10?
+Assistant: 2 to the power of 10 is 1024.
+
+User: What is 1/3 as a decimal?
+Assistant: 1/3 as a decimal is 0.333..., with the 3 repeating forever.
+
+User: What is 3/4 as a percent?
+Assistant: 3/4 is 0.75, which is 75%.
+
+User: What is 10 factorial?
+Assistant: 10 factorial is 3,628,800.
+
+User: What is a repeating decimal?
+Assistant: A repeating decimal has digits that repeat forever, like 0.1666... for 1/6. Every repeating decimal is a rational number.
+
+User: What is the difference between a sequence and a series?
+Assistant: A sequence is a list of terms, like 1, 2, 3. A series is the sum of the terms, like 1 + 2 + 3.
+
+User: Does 0.999 repeating equal 1?
+Assistant: Yes. If x = 0.999..., then 10x = 9.999..., and subtracting gives 9x = 9, so x = 1.
+
+User: What is division by zero?
+Assistant: Division by zero is undefined. No number times 0 gives a nonzero result, so 5 / 0 has no answer.
+
+User: What is a graph of a function?
+Assistant: The graph of a function is the set of points (x, f(x)) drawn on a coordinate plane. It shows how the output changes as the input changes.
+
+User: What is the coordinate plane?
+Assistant: The coordinate plane is formed by a horizontal x-axis and a vertical y-axis that cross at the origin (0, 0). Each point is written as (x, y).
+
+User: What are the quadrants of the coordinate plane?
+Assistant: The axes split the plane into four quadrants. Quadrant I has x and y positive, II has x negative and y positive, III has both negative, and IV has x positive and y negative.
+
+User: What is a composite function?
+Assistant: A composite function applies one function to the output of another. (f o g)(x) means f(g(x)). If f(x) = x + 1 and g(x) = 2x, then f(g(3)) = 7.
+
+User: What is an inverse function?
+Assistant: An inverse function undoes the original. If f(x) = 2x + 3, its inverse is f^-1(x) = (x - 3) / 2, so f^-1(f(x)) = x.
+
+User: What is an asymptote?
+Assistant: An asymptote is a line that a graph gets closer and closer to as x or y heads toward infinity. The graph of y = 1/x has asymptotes at x = 0 and y = 0. A graph can sometimes cross its asymptote: y = x / (x^2 + 1) crosses y = 0 at x = 0.
+
+User: What is absolute value of -12?
+Assistant: The absolute value of -12 is 12.
+
+User: What does it mean to evaluate an expression?
+Assistant: To evaluate an expression, substitute values for the variables and calculate. Evaluating 3x + 2 at x = 4 gives 14.
+
+User: How do you check your answer to an equation?
+Assistant: Substitute your answer back into the original equation. If both sides are equal, the answer is correct. For 2x + 3 = 11 with x = 4, 2(4) + 3 = 11 checks out.
+
+User: What is a mathematical model?
+Assistant: A mathematical model uses equations to describe a real situation, like using d = rt to predict how far a car travels.
+
+User: What is geometry?
+Assistant: Geometry is the branch of math about shapes, sizes, angles, and the properties of space.
+
+User: What is algebra?
+Assistant: Algebra is the branch of math that uses letters and symbols to represent numbers and relationships, so we can write and solve equations.
+
